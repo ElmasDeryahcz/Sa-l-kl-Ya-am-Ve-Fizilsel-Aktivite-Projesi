@@ -1,0 +1,12 @@
+body{margin:0}
+.tk button{cursor:pointer;font:600 16px Inter,sans-serif;min-height:48px;transition:transform .25s,box-shadow .25s}
+.tk button:hover{transform:scale(1.06);box-shadow:0 8px 18px rgba(0,0,0,.25)}
+.tk button:focus-visible,.tk input:focus-visible{outline:4px solid #FFB000}
+.tk h2,.tk h3{font-family:Poppins,sans-serif;margin:0}
+.tk p{margin:0}
+.breath{animation:br 8s ease-in-out infinite}
+@keyframes br{50%{transform:scale(1.5)}
+}
+@media (prefers-reduced-motion:reduce){.breath{animation:none}
+}
+

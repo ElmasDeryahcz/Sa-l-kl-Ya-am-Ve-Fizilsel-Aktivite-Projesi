@@ -1,0 +1,16 @@
+body{margin:0}
+.mg h2,.mg h3{font-family:Poppins,sans-serif;margin:0}
+.mg p{margin:0}
+.mg button{cursor:pointer;min-height:48px;width:100%;border-radius:999px;border:2px solid #1E6B45;background:#1E6B45;color:#FFFFFF;font:600 15px Inter,sans-serif;transition:all .3s}
+.mg button:hover{background:#FFFFFF;color:#1E6B45;transform:scale(1.04)}
+.mg button:focus-visible{outline:4px solid #FFB000}
+.plant{flex:0 1 96px;min-width:0;display:flex;align-items:flex-end}
+.plant svg{display:block;width:100%;height:auto;transform-origin:bottom center;animation:grow .7s cubic-bezier(.2,1.5,.4,1) both}
+@keyframes grow{from{transform:scale(0)}
+}
+.cloud{animation:drift 9s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(50px)}
+}
+@media (prefers-reduced-motion:reduce){.plant svg,.cloud{animation:none}
+}
+
